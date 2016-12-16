@@ -21,6 +21,8 @@
         - Add multiple Edge as an array. objArray has the format [['start_node', 'end_node', 'relationship'], [...], ...]
     * Graph#deleteEdge ( start_node, end_node, relationship = '' )
         - Delete edge on a graph between start_node and end_node with relationship [optional]
+    * Graph#deleteAllEdge ( start_node, end_node, directional = true )
+        - Delete all edge on a graph between start_node and end_node. if directional is false, delete both direction.
     * Graph#deleteNode( node )
         - Delete node on the graph, and all relationship with node
     * Graph#printNodes()
