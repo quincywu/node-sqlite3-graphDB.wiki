@@ -38,17 +38,23 @@
         - To save every connection in graph, user function `deleteAllEdge()` or `deleteAll()` to clear the database before saving new graph.
         - Recommend to clean graph before saving it to database.
     * Database#getGraph( callback ) //TODO
-        - Get entire graph in database. Display result in console and Use callback function to display to client who called this method.
+        - Get entire graph in database. Display result in console and Use callback function to display to client who called this method
+        - Use callback for methods chaining
     * Database#searchNode( nodeName, callback )
         - Search database for node data partly or fully match the input string. Display result on console, and callback function(rows) where each row = ['node1']
+        - Use callback for methods chaining
     * Database#searchEdge( edge, callback )
         - Search database for edge data party or fully match the input string. if input edge is not provided, it would search for empty edge ''. Display result on console, callback function(rows) where each row = ['start', 'end', 'relationship']
+        - Use callback for methods chaining
     * Database#listIncomingEdge( nodeName, callback )
         - Search database for incoming edge to nodeName. The algorithm search for end_node equals nodeName. Display result on console, callback function(rows) where each row = ['node', 'relationship']
+        - Use callback for methods chaining
     * Database#listOutgoingEdge( nodeName, callback )
         - Search database for outgoing edge of nodeName. The algorithm search for start_node equals nodeName. Display result on console, callback function(rows) where each row = ['node', 'relationship']
+        - Use callback for methods chaining
     * Database#listAllRelationship( nodeName, callback )
         - Search database for all relationship with nodeName. The algorithm search for start_node or end_node equals nodeName. Display result on console, callback function(rows) where each row = ['node', 'relationship']
+        - Use callback for methods chaining    
     * Database#cleanUnrelated() // TODO
 
     * Database#deleteAll()
