@@ -1,6 +1,6 @@
-### Documentation
+## Documentation
 
-- node.js
+### node.js
     * `Node#Node( name )`
         - Constructor create empty node with name parameter. Has properties name and edge_list
     * `Node#addEdge( end_node, edge_name = "" )`
@@ -12,7 +12,7 @@
     * `Node#modifyNode`
         - Modify the name of the node. Graph does not use this function. (deprecated)
 
-- graph.js
+### graph.js
     * `Graph#Graph()`
         - Constructor create empty graph. Has properties node_list
     * `Graph#addEdge( start_node, end_node, relationship = '' )`
@@ -26,7 +26,7 @@
     * `Graph#printNodes()`
         - Display all nodes and relationships on graph
 
-- db.js
+### db.js
     * `Database#Database( name )`
         - Constructor create empty database with name parameter and create tables of later transactions.
     * `Database#saveGraph( graph )`
