@@ -25,15 +25,18 @@
         - Delete all edge on a graph between start_node and end_node. if directional is false, delete both direction.
     * Graph#deleteNode( node )
         - Delete node on the graph, and all relationship with node
+    * Graph#clean()
+        - Clean graph by deleting nodes with no relationship related to them.
     * Graph#printNodes()
         - Display all nodes and relationships on graph
 
 ### db.js
     * Database#Database( name )
-        - Constructor create empty database with name parameter and create tables of later transactions.
+        - Constructor, create an empty database with name parameter and create tables of later transactions.
     * Database#saveGraph( graph )
         - Save graph to the database. This function only add new relationship and new node into the database. It does not modify existing node and edge.
         - To save every connection in graph, user function `deleteAllEdge()` or `deleteAll()` to clear the database before saving new graph.
+        - Recommend to clean graph before saving it to database.
     * Database#getGraph( callback ) //TODO
         - Get entire graph in database. Display result in console and Use callback function to display to client who called this method.
     * Database#searchNode( nodeName, callback )
