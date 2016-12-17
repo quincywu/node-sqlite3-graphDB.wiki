@@ -37,8 +37,8 @@
         - Save graph to the database. This function only add new relationship and new node into the database. It does not modify existing node and edge.
         - To save every connection in graph, user function `deleteAllEdge()` or `deleteAll()` to clear the database before saving new graph.
         - Recommend to clean graph before saving it to database.
-    * Database#getGraph( callback ) //TODO
-        - Get entire graph in database. Display result in console and Use callback function to display to client who called this method
+    * Database#getGraph( callback )
+        - Get entire graph in database. Display result in console and Use callback function to display to client who called this method. Callback function(rows) where each row = ['start', 'end', 'relationship']
         - Use callback for methods chaining
     * Database#searchNode( nodeName, callback )
         - Search database for node data partly or fully match the input string. Display result on console, and callback function(rows) where each row = ['node1']
